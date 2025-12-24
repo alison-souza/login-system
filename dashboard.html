@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="icon" href="./icons/profile.png" type="image/png" />
+  </head>
+  <body>
+    <button class="theme-toggle" onclick="toggleTheme()">🌙 / ☀️</button>
+
+    <div class="container dashboard">
+      <h2>Dashboard</h2>
+
+      <p id="user" class="welcome"></p>
+
+      <div class="cards">
+        <p id="card-role"></p>
+        <p id="card-users"></p>
+        <p id="card-lastlogin"></p>
+      </div>
+
+      <button
+        onclick="window.location.href='admin.html'"
+        id="admin-btn"
+        style="display: none"
+      >
+        Painel Admin
+      </button>
+
+      <button onclick="logout()" class="logout-btn">Sair</button>
+    </div>
+
+    <footer class="footer">
+      <p>
+        Desenvolvido por <strong>Alison Souza</strong> •
+        <a href="https://github.com/alison-souza" target="_blank">GitHub</a> |
+        <a href="https://www.linkedin.com/in/alison-souza-dev/" target="_blank">
+          LinkedIn
+        </a>
+      </p>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/dashboard.js"></script>
+    <script src="js/theme.js"></script>
+  </body>
+</html>
